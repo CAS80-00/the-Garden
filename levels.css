@@ -1,0 +1,125 @@
+#level-1 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+}
+#level-2 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  grid-template-areas:
+    "peas peas"
+    "onions tomatoes"
+    "lettuce carrots";
+  .peas {
+    grid-area: peas;
+  }
+}
+#level-3 {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  grid-template-areas:
+    "peas onions onions"
+    "tomatoes tomatoes lettuce"
+    "carrots carrots carrots";
+  .peas {
+    grid-area: peas;
+  }
+  .onions {
+    grid-area: onions;
+  }
+  .tomatoes {
+    grid-area: tomatoes;
+  }
+  .lettuce {
+    grid-area: lettuce;
+  }
+  .carrots {
+    grid-area: carrots;
+  }
+}
+#level-4 {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr;
+  grid-template-rows: 1fr 1fr;
+  grid-template-areas:
+    "peas peas onions carrots"
+    "tomatoes lettuce onions carrots";
+  .peas {
+    grid-area: peas;
+  }
+  .onions {
+    grid-area: onions;
+  }
+  .tomatoes {
+    grid-area: tomatoes;
+  }
+  .lettuce {
+    grid-area: lettuce;
+  }
+  .carrots {
+    grid-area: carrots;
+  }
+}
+#level-5 {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr 1fr;
+  grid-template-rows: 1fr 1fr 1fr;
+  grid-template-areas:
+    "carrots .  onions .  lettuce"
+    "carrots .  onions peas peas"
+    "carrots tomatoes tomatoes tomatoes . ";
+
+  .peas {
+    grid-area: peas;
+  }
+  .onions {
+    grid-area: onions;
+  }
+  .tomatoes {
+    grid-area: tomatoes;
+  }
+  .lettuce {
+    grid-area: lettuce;
+  }
+  .carrots {
+    grid-area: carrots;
+  }
+}
+#level-6 {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  grid-template-rows: repeat(4, 1fr);
+  .carrots {
+    grid-column: 1 / span 5;
+    grid-row: 1;
+  }
+  .onions {
+    grid-row: 2 / 4; /*starts in line 2 and finish line 4*/
+    grid-column: 1;
+  }
+  .peas {
+    grid-row: 2 / 4;
+    grid-column: 2 / 5;
+  }
+  .tomatoes {
+    grid-row: 2 / 4;
+    grid-column: 5;
+  }
+  .lettuce {
+    grid-row: 4;
+    grid-column: 1 / span 5;
+  }
+}
+#level-7 {
+  display: grid;
+  grid-template-columns: minmax(5ch, 1fr) 1fr 1fr 1fr 1fr;
+}
+#level-8 {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, 15ch);
+  grid-auto-rows: 5ch;
+}
+#level-9 {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(5rem, 1fr));
+  grid-auto-rows: 5rem;
+}
